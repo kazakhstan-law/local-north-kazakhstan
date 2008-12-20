@@ -32,7 +32,10 @@ versions:
 - date: 2008-11-14
   languages:
   - kaz
+- date: 2008-12-20
+  languages:
+  - kaz
 version_date:
-  kaz: 2008-11-14
+  kaz: 2008-12-20
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/36796/kaz/14.11.2008
+  kaz: https://zan.gov.kz/client/#!/doc/36796/kaz/20.12.2008
