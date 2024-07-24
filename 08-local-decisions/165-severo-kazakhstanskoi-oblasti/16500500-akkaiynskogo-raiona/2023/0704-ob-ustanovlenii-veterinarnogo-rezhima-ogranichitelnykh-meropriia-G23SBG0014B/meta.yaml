@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/183730/kaz/04.07.2023
   rus: https://zan.gov.kz/client/#!/doc/183730/rus/04.07.2023
+repealed_on: 2024-08-05
+repealed_by:
+  code: '199344'
+  key: G24SBG0017B
+  requisite: Решение акима Лесного сельского округа Аккайынского района Северо-Казахстанской области от 24 июля 2024 года № 17
+  title:
+    rus: О снятии ограничительных мероприятий
+    kaz: Шектеу іс-шараларын тоқтату туралы
+  link: https://zan.gov.kz/client/#!/doc/199344/rus
