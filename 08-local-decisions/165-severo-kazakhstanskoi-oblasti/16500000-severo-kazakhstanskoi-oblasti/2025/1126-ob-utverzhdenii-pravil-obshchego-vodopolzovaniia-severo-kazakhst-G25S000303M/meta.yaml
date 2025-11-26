@@ -1,0 +1,26 @@
+key: G25S000303M
+akn: /akn/kz/act/2025-11-26/G25S000303M
+act_code: '218082'
+requisite: Решение Северо-Казахстанского областного маслихата от 26 ноября 2025 года № 30/3
+title:
+  rus: Об утверждении правил общего водопользования Северо-Казахстанской области
+  kaz: Солтүстік Қазақстан облысының Ортақ су пайдаланудың қағидаларын бекіту туралы
+form: РЕШ
+type_codes:
+- ПРАВ
+- РЕШ
+approved_on: 2025-11-26
+in_force_from: 2025-12-15
+approved_by:
+- '165000000002'
+versions:
+- date: 2025-11-26
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2025-11-26
+  rus: 2025-11-26
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/218082/kaz/26.11.2025
+  rus: https://zan.gov.kz/client/#!/doc/218082/rus/26.11.2025
