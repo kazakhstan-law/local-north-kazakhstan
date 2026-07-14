@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/167814/kaz/06.05.2022
   rus: https://zan.gov.kz/client/#!/doc/167814/rus/06.05.2022
+repealed_on: 2026-08-01
+repealed_by:
+  code: '227741'
+  key: G26SD00432M
+  requisite: Решение Акжарского районного маслихата Северо-Казахстанской области от 14 июля 2026 года № 43-2
+  title:
+    rus: О признании утратившими силу некоторых решений районного маслихата
+    kaz: Аудандық мәслихаттың кейбір шешімдерінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/227741/rus
